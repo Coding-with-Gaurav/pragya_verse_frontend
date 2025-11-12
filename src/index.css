@@ -1,0 +1,36 @@
+/* Import fonts FIRST */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;700&display=swap');
+
+/* Then Tailwind directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Now your custom global styles */
+body, html {
+  font-family: 'Noto Serif Devanagari', serif;
+}
+
+.song-card {
+  @apply bg-white rounded-lg p-6 shadow-md transition-transform text-black hover:-translate-y-1;
+}
+
+.dark .song-card {
+  @apply bg-gray-800 shadow-lg text-gray-200;
+}
+
+.song-title {
+  @apply text-xl font-semibold text-black dark:text-gray-200;
+}
+
+.audio-player {
+  @apply w-full mt-4;
+}
+
+.noto-sans-devanagari {
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}

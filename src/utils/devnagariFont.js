@@ -1,0 +1,3 @@
+export const devanagariFont = `
+<PASTE YOUR BASE64 ENCODED NOTO SANS DEVANAGARI FONT HERE>
+`;
